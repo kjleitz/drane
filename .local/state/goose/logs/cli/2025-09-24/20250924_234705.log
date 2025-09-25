@@ -1,0 +1,1 @@
+{"timestamp":"2025-09-25T03:47:05.222010Z","level":"INFO","fields":{"message":"CLI command executed","counter.goose.cli_commands":1,"command":"configure"},"target":"goose_cli::cli"}

@@ -68,7 +68,7 @@ Drane orchestrates small LLMs through tightly scoped planning, implementation, a
 4. **Phase 3 – Agent Runner & Workspace Ops**
    - Goose adapter, context builder, scratch workspace manager, diff sanity checks, Git helpers.
 5. **Phase 4 – Implementation & Testing Loops**
-   - Implementer/tester/fixer workflows, quality gates, automated test harness, failure triage.
+   - Implementer/tester/fixer workflows, quality gates, automated test harness, failure triage with automatic fixer task generation, resumable runs, manual pause/resume controls, and stage metrics/logging.
 6. **Phase 5 – Resilience & Observability**
    - Checkpointing, recovery flows, telemetry dashboard, adaptive prompting, manual controls.
 7. **Phase 6 – End-to-End Validation**
@@ -81,6 +81,6 @@ Drane orchestrates small LLMs through tightly scoped planning, implementation, a
 - Documentation: architecture doc, prompt catalog, troubleshooting guide, operational playbook.
 
 ## Next Actions
-1. Confirm tech stack choices and persistence mechanism.
-2. Draft planner/implementer/tester prompt templates with guardrail checklists.
-3. Bootstrap repository scaffold and initial modules following Phase 0 deliverables.
+1. Replace the execution stub with real workspace diff application and VCS staging.
+2. Implement tester/fixer loops that validate implementation output and feed remediation tasks.
+3. Introduce runtime controls (pause/resume), richer logging dashboards, and operator overrides.

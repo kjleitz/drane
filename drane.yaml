@@ -1,0 +1,7 @@
+primary_model: qwen3
+project_root: .
+state_dir: .drane
+models:
+  - name: qwen3
+    provider: ollama
+    model: qwen3

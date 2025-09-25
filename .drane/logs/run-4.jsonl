@@ -1,0 +1,3 @@
+{"timestamp": "2025-09-25T03:46:58.346135+00:00", "event": "run.start", "payload": {"run_id": 4}}
+{"timestamp": "2025-09-25T03:46:58.348951+00:00", "event": "planning.seed", "payload": {"run_id": 4, "planning_task_id": 7}}
+{"timestamp": "2025-09-25T03:46:58.364533+00:00", "event": "planning.error", "payload": {"run_id": 4, "error": "Goose command failed with exit code 101: thread 'main' panicked at /Users/runner/work/goose/goose/crates/goose-cli/src/session/builder.rs:190:10:\nNo provider configured. Run 'goose configure' first\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"}}
